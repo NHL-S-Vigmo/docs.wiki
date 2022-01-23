@@ -136,9 +136,6 @@ Once the script completes, your MySQL installation will be secured.
 ### 1.1.3 NodeJS
 Make sure you have installed the latest LTS version of nodejs. You can do this by downloading and installing this via this installation link. Check if the installation was successful by typing `node -v` into a console.
 
-### 1.1.4 Ngnix
-Install Nginx my running the following command: `sudo apt install nginx`. 
-
 ## 1.2 Database Configuration
 Open up the mysql command prompt and sign in to begin this configuration step: 
 `sudo mysql -u root` As the root user this should sign you in directly.
@@ -164,6 +161,4 @@ With this command you can grant him all privileges on the database created in st
 ```sql
 GRANT ALL PRIVILEGES ON vigmo.* TO 'vigmo'@'localhost';
 ```
-
-## 1.3 
 
