@@ -1,5 +1,3 @@
-Run the api on the server
-
 # Run the .war file in tomcat
 Download the .war file from the latest github release by clicking [here](https://github.com/NHL-S-Vigmo/Api/releases/latest) and downloading the VigmoRelease.war from the assets. Rename the war file to `ROOT.war`. 
 
