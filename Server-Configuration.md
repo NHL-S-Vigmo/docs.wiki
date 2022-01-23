@@ -137,6 +137,7 @@ Once the script completes, your MySQL installation will be secured.
 Make sure you have installed the latest LTS version of nodejs. You can do this by downloading and installing this via this installation link. Check if the installation was successful by typing `node -v` into a console.
 
 ### 1.1.4 Ngnix
+Install Nginx my running the following command: `sudo apt install nginx`. 
 
 ## 1.2 Database Configuration
 Open up the mysql command prompt and sign in to begin this configuration step: 
