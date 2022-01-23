@@ -22,6 +22,10 @@ To setup the project, we need to set some configuration values in order to work 
 The `REACT_APP_DATA_URL` is the url where the api is served. The `REACT_APP_AUTH_URL` is the route where the application wants to authenticate the user. For most instances you dont have to change the authentication url.
 
 ## Run the project
-After installing the project, start the Admin Panel by typing the following command: `npm start` and pressing `enter`. This can also take a minute or two. When this is finished, your browser should automatically pop up and redirect you to the login screen [http://localhost:3000/](http://localhost:3000/#/login).
+After installing the project, start the Admin Panel by typing the following command: `npm start` and pressing `enter`. This can also take a minute or two. When this is finished, your browser should show the welcome screen like the screenshot below.
+
+![welcome-screen](https://raw.githubusercontent.com/NHL-S-Vigmo/Admin-Panel/main/docs/img/welcome-screen.png "Welcome Screen")
+
+When you click on the `Go to admin panel` button, you will be redirected to the login screen [http://localhost:3000/#!/login](http://localhost:3000/#!/login).
 
 ![login-screen](https://raw.githubusercontent.com/NHL-S-Vigmo/Admin-Panel/main/docs/img/login-screen.png "Login Screen")
