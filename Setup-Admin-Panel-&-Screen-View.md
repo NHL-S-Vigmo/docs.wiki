@@ -1,7 +1,7 @@
 # Installation
 The installation guide is written with in mind that you have a windows computer with a windows operating system.
 
-To install the Admin Panel correctly, you should first follow the installation steps of the [Api Repository](https://github.com/NHL-S-Vigmo/Api#how-to-install). Once you have installed the [Api Repository](https://github.com/NHL-S-Vigmo/Api#how-to-install), run the webserver and mysql server. After following the [Api Repository](https://github.com/NHL-S-Vigmo/Api#how-to-install) steps you have to make sure you have installed the latest LTS version of `nodejs`. You can do this by downloading and installing this via [this installation link](https://nodejs.org/en/download/). Once you have everything installed, you can begin to install the Admin Panel.  
+> To install the Admin Panel correctly, you should first follow the installation steps of the [Server Configuration](https://github.com/NHL-S-Vigmo/docs/wiki/Server-Configuration) and the installation steps on how to [Run the api](https://github.com/NHL-S-Vigmo/docs/wiki/Run-the-api)
 
 Start by downloading the project and saving it to your new favourite folder. Once you have installed the project open a terminal at the root path of the Admin Panel project. You can quickly do this by typing `cmd` in the navigation bar and pressing `enter`.
 
@@ -26,6 +26,6 @@ After installing the project, start the Admin Panel by typing the following comm
 
 ![welcome-screen](https://raw.githubusercontent.com/NHL-S-Vigmo/Admin-Panel/main/docs/img/welcome-screen.png "Welcome Screen")
 
-When you click on the `Go to admin panel` button, you will be redirected to the login screen [http://localhost:3000/#!/login](http://localhost:3000/#!/login).
+When you click on the `Go to admin panel` button, you will be redirected to the login screen [http://localhost:3000/#!/login](http://localhost:3000/#!/login)
 
 ![login-screen](https://raw.githubusercontent.com/NHL-S-Vigmo/Admin-Panel/main/docs/img/login-screen.png "Login Screen")
