@@ -115,7 +115,7 @@ sudo ufw allow 8080/tcp
 ```
 <img src="https://raw.githubusercontent.com/NHL-S-Vigmo/docs/main/markups/danger-firewall.svg">
 
-#### 1.1.2 MySQL
+### 1.1.2 MySQL
 Install mysql my running the following command: `sudo apt install mysql-server`.
 
 After installing mysql, you have to configure mysql. This can be done by running `sudo mysql_secure_installation`.
@@ -133,29 +133,29 @@ From there, you can press Y and then ENTER to accept the defaults for all the su
 
 Once the script completes, your MySQL installation will be secured.
 
-#### 1.1.3 NodeJS
+### 1.1.3 NodeJS
 Make sure you have installed the latest LTS version of nodejs. You can do this by downloading and installing this via this installation link. Check if the installation was successful by typing `node -v` into a console.
 
-#### 1.1.4 Ngnix
+### 1.1.4 Ngnix
 
-### 1.2 Database Configuration
+## 1.2 Database Configuration
 Open up the mysql command prompt and sign in to begin this configuration step: 
 `sudo mysql -u root` As the root user this should sign you in directly.
 
-#### 1.2.1 Creating the database user.
+### 1.2.1 Creating the database user.
 Once you accessed the mysql terminal, you will have to create a database user by entering the following command and changing the `password`:
 ```sql
 CREATE USER 'vigmo'@'localhost' IDENTIFIED BY 'password';
 ```
 
-#### 1.2.2 Creating vigmo database
+### 1.2.2 Creating vigmo database
 
 Run the command `CREATE DATABASE vigmo;` to create the vigmo database. (if you prefer another name, you can replace this in every following script yourself)
 
 Now run the latest database script found in the api repo (checking compatability with the latest release is recommended)
 The script can be found [here /vigmo.sql](https://github.com/NHL-S-Vigmo/Api/blob/master/vigmo.sql)
 
-#### 1.2.3 Granting the vigmo user permissions
+### 1.2.3 Granting the vigmo user permissions
 In step [1.2.1](#121-creating-the-database-user) we created the vigmo user on the database.
 
 With this command you can grant him all privileges on the database created in step [1.2.2](#122-creating-vigmo-database)
@@ -164,5 +164,5 @@ With this command you can grant him all privileges on the database created in st
 GRANT ALL PRIVILEGES ON vigmo.* TO 'vigmo'@'localhost';
 ```
 
-### 1.3 
+## 1.3 
 
