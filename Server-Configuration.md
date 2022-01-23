@@ -1,7 +1,7 @@
 # 1. Server Configuration
 First you need to set up your hosting environment in the right way. We highly recommend you use linux. In the example we are using `Ubuntu 20.04.3 LTS`
 
-## 1.1 Installing Everything
+## 1.1 Installing the Webserver, Mysql database, NodeJs and Nginx
 Before starting the commands make sure your system is up to date with 
 ```shell
 sudo apt update
