@@ -115,13 +115,6 @@ sudo ufw allow 8080/tcp
 ```
 <img src="https://raw.githubusercontent.com/NHL-S-Vigmo/docs/main/markups/danger-firewall.svg">
 
-Next thing we do is allow access to the tomcat management interface. This is usefull for deploying WAR files in an easy manner.  
-
-Open the `tomcat-user.xml` file: 
-```shell
-sudo nano /opt/tomcat/latest/conf/tomcat-users.xml
-```
-
 ### 1.1.2 MySQL
 
 ### 1.1.3 NodeJS
