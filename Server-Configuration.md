@@ -115,7 +115,10 @@ sudo ufw allow 8080/tcp
 ```
 <img src="https://raw.githubusercontent.com/NHL-S-Vigmo/docs/main/markups/danger-firewall.svg">
 
-### 1.1.2 MySQL
+### 1.1.2 NodeJS
+Make sure you have installed the latest LTS version of nodejs. You can install the latest version by running the following command: `sudo apt install nodejs`. Check if the installation was successful by typing `node -v` into a console. The console should return the latest version number.
+
+### 1.1.3 MySQL
 Install mysql my running the following command: `sudo apt install mysql-server`.
 
 After installing mysql, you have to configure mysql. This can be done by running `sudo mysql_secure_installation`.
@@ -132,9 +135,6 @@ The script will ask if you want to continue with the password you just entered o
 From there, you can press `Y` and then `ENTER` to accept the defaults for all the subsequent questions. This will remove some anonymous users and the test database, disable remote root logins, and load these new rules so that MySQL immediately respects the changes you have made.
 
 Once the script completes, your MySQL installation will be secured.
-
-### 1.1.3 NodeJS
-Make sure you have installed the latest LTS version of nodejs. You can do this by downloading and installing this via this installation link. Check if the installation was successful by typing `node -v` into a console.
 
 ## 1.2 Database Configuration
 Open up the mysql command prompt and sign in to begin this configuration step: 
